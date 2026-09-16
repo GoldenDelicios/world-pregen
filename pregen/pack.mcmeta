@@ -1,6 +1,7 @@
 {
   "pack": {
-    "pack_format": 48,
-    "description": "World Pregen datapack"
+    "description": "World Pregen datapack",
+    "min_format": [101, 0],
+    "max_format": 121
   }
 }
