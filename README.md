@@ -1,7 +1,9 @@
 # world-pregen
 Minecraft datapack: Pre-generate a Minecraft world before playing
 
-Compatible with Minecraft 26.1 – 26.1.2 (data pack format 101).
+Compatible with Minecraft 26.1 – 26.3 (data pack formats 101 – 121). Tested on 26.1.2 and 26.3.
+
+This is a maintained fork of [GoldenDelicios/world-pregen](https://github.com/GoldenDelicios/world-pregen), which has not been updated since Minecraft 1.21.0. Download the datapack zip from [Releases](https://github.com/mgjuhler/world-pregen/releases).
 
 ## How to use:
 * Drop the datapack into your world's datapacks folder. The usual path is `.minecraft/saves/<world>/datapacks` for singleplayer or `world/datapacks` for servers.
